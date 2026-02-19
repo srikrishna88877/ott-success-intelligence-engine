@@ -154,7 +154,7 @@ st.markdown(
 # HERO SECTION
 # ---------------------------------------------------
 st.markdown('<div class="main-title">🎬 OTT Success Intelligence Engine</div>', unsafe_allow_html=True)
-st.markdown('<div class="subtitle">Creative Capital & Genre-Driven Prediction for the Indian Market</div>', unsafe_allow_html=True)
+st.markdown('<div class="subtitle">Creative Capital & Genre-Driven Content Success Modeling</div>', unsafe_allow_html=True)
 st.markdown('<div class="team"><b>Presented by:</b><br>Malaika Kapoor | Harshit Rayzada | Kanchan Bhalla | Shivanshu Mittal | Sri Krishna Aakeelu | Param Mahalingam</div>', unsafe_allow_html=True)
 
 st.markdown("<br><br>", unsafe_allow_html=True)
@@ -225,3 +225,4 @@ else:
 
 st.markdown("---")
 st.markdown("Model: Gradient Boosting | Features: Creative Capital + Genre Encoding")
+
